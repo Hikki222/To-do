@@ -4,12 +4,12 @@
  пустая — вывести сообщение «Название задачи не указано». 
  Если не пустая — вывести «Задача: …».*/
 
-let title = '';
-if (title === '') {
-    console.log('Название задачи не указано');
-} else {
-    console.log(title)
-}
+// let title = '';
+// if (title === '') {
+//     console.log('Название задачи не указано');
+// } else {
+//     console.log(title)
+// }
 
 /*
 Задача: создать переменную tasks с числом задач. Написать условие:
@@ -17,22 +17,22 @@ if (title === '') {
 если задач меньше или равно 3 — «Немного задач»;
 если больше — «Много задач».*/
 
-let tasks = 3;
-if (tasks === 0) {
-    console.log("Список пуст")
-} else if (tasks <= 3 && tasks > 0) {
-    console.log("Немного задач")
-} else {
-    console.log("Много задач");
-}
+// let tasks = 3;
+// if (tasks === 0) {
+//     console.log("Список пуст")
+// } else if (tasks <= 3 && tasks > 0) {
+//     console.log("Немного задач")
+// } else {
+//     console.log("Много задач");
+// }
 
 /*Задача: завести переменную isCompleted (true/false). Написать условие:
 если задача завершена — вывести «Задача выполнена»;
 иначе — «Задача ещё в работе».*/
 
-let isCompleted = true;
-if (isCompleted) {
-    console.log("Задача выполнена")
-} else {
-    console.log("Задача ещё в работе")
-}
+// let isCompleted = true;
+// if (isCompleted) {
+//     console.log("Задача выполнена")
+// } else {
+//     console.log("Задача ещё в работе")
+// }

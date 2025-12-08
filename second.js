@@ -5,24 +5,24 @@
 let a = 10;
 let b = 5;
 /*Сумма*/
-console.log(a + b)
+// console.log(a + b)
 
 /*Разность*/
-console.log(a - b)
+// console.log(a - b)
 
 /*Произведение*/
-console.log(a * b)
+// console.log(a * b)
 
 /*Деление*/
-console.log(a / b)
+// console.log(a / b)
 
 /*Объявить две строковые переменные: имя и фамилия.
 Объединить имя и фамилию в одну строку и сохранить в отдельную переменную.*/
 
-let userName = "Vitaliy";
-let lastName = "Komarov";
-let fullName = (`${userName} ${lastName}`);
-console.log(fullName)
+// let userName = "Vitaliy";
+// let lastName = "Komarov"
+// let fullName = (`${userName} ${lastName}`)
+// console.log(fullName)
 
 /*Создать переменную title и проверить: если строка
 пустая — вывести сообщение «Название задачи не указано», иначе вывести «Задача: …».*/
@@ -31,7 +31,7 @@ let title = 8;
 if (title === ''){
     console.log("Название задачи не указано");
 } else {
-    console.log("Задача: …")
+    // console.log("Задача: …")
 }
 
 /*Создать переменную tasks (число задач) и проверить:
@@ -43,9 +43,9 @@ let task = 6;
 if (tasks === 0) {
     console.log("Список пуст")
 } else if (tasks >=1 && taska <=3) {
-    console.log("Немного задач")
+    // console.log("Немного задач")
 } else {
-    console.log("Много задач")
+    // console.log("Много задач")
 }
 
 /*Создать переменную isCompleted (true/false). Если задача выполнена — вывести «Задача выполнена», иначе — «Задача ещё в работе».
@@ -76,13 +76,13 @@ if (tasks > 0 && urgent) {
 Если хотя бы одна роль true → вывести «Доступ разрешён», 
 иначе — «Доступ запрещён»*/
 
-let isAdmin = false;
-let isModerator = true; 
-if (isAdmin || isModerator) {
-    console.log("Доступ разрешён");
-} else {
-    console.log("Доступ запрещён");
-}
+// let isAdmin = false;
+// let isModerator = true; 
+// if (isAdmin || isModerator) {
+//     console.log("Доступ разрешён");
+// } else {
+//     console.log("Доступ запрещён");
+// }
 
 
 /*Реализовать задачу «Скидка в магазине».
@@ -92,13 +92,13 @@ if (isAdmin || isModerator) {
 если сумма от 1000 до 5000, вывести сообщение: «Скидка 5%»;
 если сумма больше или равна 5000, вывести сообщение: «Скидка 10%».*/
 
-let amount = 4500; 
-if (amount === 0) {
-    console.log("Корзина пуста");
-} else if (amount < 1000) {
-    console.log("Скидка не применяется");
-} else if (amount >= 1000 && amount < 5000) {
-    console.log("Скидка 5%");
-} else {
-    console.log("Скидка 10%");
-}
+// let amount = 4500; 
+// if (amount === 0) {
+//     console.log("Корзина пуста");
+// } else if (amount < 1000) {
+//     console.log("Скидка не применяется");
+// } else if (amount >= 1000 && amount < 5000) {
+//     console.log("Скидка 5%");
+// } else {
+//     console.log("Скидка 10%");
+// }
